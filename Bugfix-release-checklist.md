@@ -21,6 +21,10 @@
 - [ ] Wait for the newly triggered Github Actions workflows to complete on `main`. 
 - [ ] Download the zipped artifacts from the completed workflow. There should be a wheel for each supported OS/python version combination, named like `Wheel for <OS> <python version>.zip`, and a single `Source distribution.zip`.
 - [ ] Unzip the downloaded wheel and sdist artifacts. **NOTE: Clicking the zipped sdist in Finder will uncompress both the top-level zip and the nested tar.gz. Use `unzip` instead to preserve the tar.gz.**
+   * If you have all of the actions-generated artifacts all in a single directory you can unzip them all at once with the following in a bash shell:
+      ```
+      find . -name "*.zip" -exec unzip '{}' \;
+      ```
 - [ ] Create a release on Github:
    - [ ] On the [releases page](https://github.com/natcap/pygeoprocessing/releases), click "Draft a new release". 
    - [ ] Select the new tag in the "Choose a tag" dropdown.
