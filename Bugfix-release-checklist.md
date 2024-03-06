@@ -36,9 +36,8 @@
    - [ ] Install `twine`, if not already installed
    - [ ] Use `twine` to upload all the `.whl` files and the source distribution `.tar.gz` to PyPI:
       ```
-      twine upload <files>
+      twine upload  --username=__token__ --password="$PYPI_API_TOKEN" <files>
       ```
-      Enter username and password for PyPI when prompted.
 - [ ] Announce the release as appropriate. For a bugfix release, an announcement in the `#softwareteam` channel should be enough.
 
 
