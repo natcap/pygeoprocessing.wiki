@@ -19,7 +19,10 @@
    git push upstream X.X.X
    ```
 - [ ] Wait for the newly triggered Github Actions workflows to complete on `main`. 
-- [ ] Download the zipped artifacts from the completed workflow. There should be a wheel for each supported OS/python version combination, named like `Wheel for <OS> <python version>.zip`, and a single `Source distribution.zip`.
+- [ ] Download the zipped artifacts from the completed workflow. There should be a wheel for each supported OS/python version combination, named like `Wheel for <OS> <python version>.zip`, and a single `Source distribution.zip`.  You can also do this in one go with the Run ID:
+      ```
+      gh run --repo natcap/pygeoprocessing --dir . <run id> 
+      ```
 - [ ] Unzip the downloaded wheel and sdist artifacts. **NOTE: Clicking the zipped sdist in Finder will uncompress both the top-level zip and the nested tar.gz. Use `unzip` instead to preserve the tar.gz.**
    * If you have all of the actions-generated artifacts all in a single directory you can unzip them all at once with the following in a bash shell:
       ```
